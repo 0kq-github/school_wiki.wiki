@@ -22,11 +22,11 @@
 
 ### 運営メンバー  
 発案者  
-raitonebumi  
+[raitonebumi](https://twitter.com/zySNkyXEwMDOMGm)  
 データパック  
-kokage_  
+[kokage_](https://twitter.com/kokage_1230)  
 建築、デバッグ  
-murdersans okojyo9 BanBan139 Con_66  
+[murdersans](https://twitter.com/ClhgeBPtVYPbVbX) [okojyo9](https://twitter.com/HuHami) [BanBan139](https://twitter.com/Banbiban139) [Con_66](https://twitter.com/con66_kp)  
 鯖、wiki、リソパ  
-0kq
+[0kq](https://twitter.com/_0kq_)
 
