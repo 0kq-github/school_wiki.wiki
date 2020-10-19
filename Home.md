@@ -21,8 +21,12 @@
 ***
 
 ### 運営メンバー  
-発案者 raitonebumi  
-データパック kokage_  
-建築、デバッグ murdersans okojyo9 BanBan139 Con_66  
-鯖、wiki、リソパ　0kq
+発案者  
+raitonebumi  
+データパック  
+kokage_  
+建築、デバッグ  
+murdersans okojyo9 BanBan139 Con_66  
+鯖、wiki、リソパ  
+0kq
 
